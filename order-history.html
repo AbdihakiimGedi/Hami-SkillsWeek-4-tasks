@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order History</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Hami MiniMarket</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cart.html">Cart <span id="cart-counter">0</span></a></li>
+            <li><a href="order-history.html">Orders</a></li>
+        </ul>
+    </nav>
+
+    <!-- Back button -->
+    <button id="back-btn" class="back-btn">← Back to Home</button>
+
+    <h2 class="page-title">Your Order History</h2>
+
+    <div id="history-list"></div>
+
+    <script type="module" src="js/order-history.js"></script>
+    <script>
+        // Back button navigation
+        document.getElementById('back-btn').addEventListener('click', () => {
+            window.location.href = 'index.html';
+        });
+    </script>
+</body>
+</html>

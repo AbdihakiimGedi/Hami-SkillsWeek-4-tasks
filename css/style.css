@@ -1,0 +1,260 @@
+/* ===== Global Styles ===== */
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f8f8;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ===== Navbar ===== */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4CAF50;
+    padding: 1rem 2rem;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #fff;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+#cart-counter {
+    background: #fff;
+    color: #4CAF50;
+    padding: 2px 8px;
+    border-radius: 50%;
+    font-size: 12px;
+    vertical-align: top;
+    margin-left: 5px;
+}
+
+/* ===== Product Grid ===== */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1rem;
+    padding: 1rem 2rem;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+.product-card:hover {
+    transform: translateY(-3px);
+}
+
+.product-card img {
+    max-width: 100%;
+    border-radius: 6px;
+}
+
+button {
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    margin-top: 0.5rem;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* ===== Cart ===== */
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.cart-info {
+    flex: 1;
+}
+
+.qty-box {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.qty-box button {
+    width: 30px;
+    height: 30px;
+}
+
+.qty-input {
+    width: 50px;
+    text-align: center;
+}
+
+/* ===== Order History Page ===== */
+.back-btn {
+    display: inline-block;
+    margin: 20px;
+    padding: 8px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+.back-btn:hover {
+    background-color: #45a049;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #333;
+}
+
+#history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 0 20px 40px 20px;
+}
+
+.order-box {
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    padding: 20px;
+    transition: transform 0.2s;
+}
+.order-box:hover {
+    transform: translateY(-4px);
+}
+
+.order-box h3 {
+    margin-bottom: 15px;
+    color: #222;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.order-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+}
+
+.order-box ul li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.order-box ul li:last-child {
+    border-bottom: none;
+}
+
+.order-box ul li img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 15px;
+}
+
+.order-item-info {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.order-item-info span {
+    margin-left: 5px;
+    font-size: 14px;
+    color: #555;
+}
+
+.order-box p.total {
+    text-align: right;
+    font-weight: bold;
+    font-size: 16px;
+    color: #111;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .order-box ul li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .order-box p.total {
+        text-align: left;
+    }
+
+    #history-list {
+        padding: 0 10px 30px 10px;
+    }
+}

@@ -1,0 +1,7 @@
+[
+  { "id": "1", "name": "Apple", "category": "Fruit", "price": 0.5, "image": "images/apple.jpg" },
+  { "id": "2", "name": "Banana", "category": "Fruit", "price": 0.3, "image": "images/banana.jpg" },
+  { "id": "3", "name": "Carrot", "category": "Vegetable", "price": 0.4, "image": "images/carrot.jpg" },
+  { "id": "4", "name": "Tomato", "category": "Vegetable", "price": 0.6, "image": "images/tomato.jpg" },
+  { "id": "5", "name": "Orange", "category": "Fruit", "price": 0.7, "image": "images/orange.jpg" }
+]
